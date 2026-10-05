@@ -108,6 +108,15 @@ The existing target offers **Learn & Practice**, opening `/grammar/ser-estar.htm
 **VERBS LIKE GUSTAR II**  
 `https://spanish-practice-center-preview.pages.dev/resources.html#verbs-like-gustar-ii`
 
+**CONDITIONAL SENTENCES WITH SI**  
+`https://spanish-practice-center-preview.pages.dev/resources.html#conditional-sentences-with-si`
+
+**PRONOMINAL VERBS**  
+`https://spanish-practice-center-preview.pages.dev/resources.html#pronominal-verbs`
+
+**VERBS OF CHANGE**  
+`https://spanish-practice-center-preview.pages.dev/resources.html#verbs-of-change`
+
 ## Grammar · Subjunctive
 
 **Subjunctive Trigger Map**  
