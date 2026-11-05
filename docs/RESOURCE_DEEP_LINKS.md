@@ -117,6 +117,9 @@ The existing target offers **Learn & Practice**, opening `/grammar/ser-estar.htm
 **VERBS OF CHANGE**  
 `https://spanish-practice-center-preview.pages.dev/resources.html#verbs-of-change`
 
+**RELATIVE CLAUSES & RELATIVE PRONOUNS**
+`https://spanish-practice-center-preview.pages.dev/resources.html#relative-clauses-relative-pronouns`
+
 ## Grammar · Subjunctive
 
 **Subjunctive Trigger Map**  
