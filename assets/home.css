@@ -30,7 +30,7 @@
 .home .tone-sage .home-icon { background: var(--home-sage-soft); color: var(--home-sage-ink); }
 .home .tone-lavender .home-icon { background: var(--home-lavender-soft); color: var(--home-lavender-ink); }
 .home-tool p { line-height: 1.5; margin-bottom: 18px; }
-.home-tool > a { margin-top: auto; }
+.home-tool > a, .home-tool > .trainer-status { margin-top: auto; }
 .home-tool > a, .home-resource a { min-height: 44px; }
 .home [data-student-access]::after { content: "🔒"; margin-left: .35rem; font-size: .78em; line-height: 1; filter: grayscale(1); opacity: .72; }
 .home:is(.student-authenticated, .auth-disabled) [data-student-access]::after { display: none; }
