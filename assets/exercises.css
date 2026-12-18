@@ -1,0 +1,48 @@
+.exercises{background:white}
+.exercises main{max-width:1020px;outline:none;padding-top:1.8rem}
+.exercises h1{font-size:clamp(2rem,5vw,3rem);margin:.45em 0}
+.exercises h2{color:var(--blue);font-size:1.35rem;letter-spacing:-.025em;margin:0}
+.exercises p{margin:0 0 .8rem}
+.exercises .bar,.exercises .tools,.exercises .row{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.exercises .bar{justify-content:space-between;margin-bottom:1.35rem}
+.exercises main button,.exercises select,.exercises .action{font:inherit;color:var(--blue);background:white;border:1px solid var(--line);border-radius:6px;padding:.45rem .86rem;min-height:42px;font-weight:600;text-decoration:none;cursor:pointer}
+.exercises select{font-weight:400;max-width:100%}
+.exercises main button:hover,.exercises .action:hover{background:var(--soft)}
+.exercises main .primary,.exercises main [aria-pressed=true],.exercises .action.primary{color:white;background:var(--blue);border-color:var(--blue)}
+.exercises .tag{font-size:.76rem;font-weight:bold;color:var(--blue);letter-spacing:.1em;text-transform:uppercase}
+.exercises .intro{padding:clamp(1.1rem,4vw,2.1rem);border-radius:12px;background:#faf6ec;margin-bottom:1.4rem}
+.exercises .intro p{max-width:68ch}
+.exercises .progress{height:7px;border-radius:8px;background:#e1e3de;overflow:hidden;margin-top:1rem}
+.exercises .progress div{height:100%;background:#387563}
+.exercises .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,385px),1fr));gap:1.25rem;align-items:start;margin-top:1.5rem}
+.exercises .topic{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.exercises .topic h2{background:var(--soft);padding:.8rem 1rem;font-size:1.15rem}
+.exercises .topic a{display:flex;gap:.75rem;padding:.8rem 1rem;align-items:center;line-height:1.4;text-decoration:none;border-top:1px solid var(--line)}
+.exercises .topic a:hover{text-decoration:underline}
+.exercises .topic a span:last-child{margin-left:auto;color:#27614d;font-size:.9rem;white-space:nowrap}
+.exercises small{color:var(--muted);font-size:.85rem}
+.exercises .sample{border-left:3px solid #bd8149;padding-left:1rem;margin-top:1rem}
+.exercises .sample strong{display:block;color:var(--blue)}
+.exercises .scroll{overflow-x:auto;margin:1.3rem 0}
+.exercises table{width:100%;border-collapse:collapse;color:var(--blue)}
+.exercises td,.exercises th{text-align:left;padding:.6rem;border:1px solid var(--line);min-width:80px}
+.exercises tr:nth-child(odd),.exercises th{background:var(--soft)}
+.exercises .tools{position:sticky;top:0;z-index:2;padding:.6rem 0;gap:.36rem;background:white;border-block:1px solid var(--line);margin-top:1rem}
+.exercises .tools button{padding:.2rem;min-width:36px;min-height:38px}
+.exercises .tools b{margin-left:auto;color:var(--blue)}
+.exercises .item{padding:1.2rem 0;border-bottom:1px solid var(--line);font-size:1.09rem;line-height:2.3;overflow-wrap:anywhere}
+.exercises .item>small{display:inline-block;min-width:2rem;font-weight:bold}
+.exercises .story .item{border:none;padding:.44rem 0}
+.exercises .item input{width:10em;max-width:100%;padding:.2rem .45rem;line-height:1.65;border-radius:5px;background:#f9fbfd;text-align:center}
+.exercises .item .ok{background:#e5f5ea;border-color:#317353;color:#24543e}
+.exercises .item .bad{background:#fff0ea;border-color:#b64c29;color:#983c1e}
+.exercises .feedback{font-size:.94rem;line-height:1.55;color:#93401a;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.exercises .feedback:empty{display:none}
+.exercises .feedback button{font-size:.87rem;min-height:34px;padding:.25rem .55rem}
+.exercises .options{display:flex;flex-wrap:wrap;gap:.55rem;line-height:1.4;margin-top:.35rem}
+.exercises .options button{text-align:left;font-weight:400}
+.exercises .end{margin:1.5rem 0;padding:1.1rem;background:var(--soft);border-radius:8px}
+.exercises details{margin:1rem 0;color:var(--blue)}
+.exercises summary{font-weight:bold}
+.exercises .search{flex:1;min-width:min(100%,250px);width:auto;padding:.56rem .8rem}
+@media(max-width:540px){.exercises main{padding-inline:1rem}.exercises .tools{gap:3px}.exercises .tools button{min-width:30px}.exercises .tools b{font-size:.82rem}.exercises .item{font-size:1rem}.exercises .topic a{gap:.55rem;padding:.8rem}.exercises .tools{top:0}}
