@@ -46,3 +46,10 @@
 .exercises summary{font-weight:bold}
 .exercises .search{flex:1;min-width:min(100%,250px);width:auto;padding:.56rem .8rem}
 @media(max-width:540px){.exercises main{padding-inline:1rem}.exercises .tools{gap:3px}.exercises .tools button{min-width:30px}.exercises .tools b{font-size:.82rem}.exercises .item{font-size:1rem}.exercises .topic a{gap:.55rem;padding:.8rem}.exercises .tools{top:0}}
+.exercises .levels{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.exercises .levels a{text-align:center;flex:1 1 9rem}
+.exercises .inlineChoices{display:inline;color:var(--muted)}
+.exercises .inlineChoices button{padding:.15em .45em;min-height:38px;line-height:1.45;font-size:1rem;margin-block:.2rem}
+.exercises main .item [aria-pressed=true].ok{background:#e5f5ea;border-color:#317353;color:#24543e}
+.exercises main .item [aria-pressed=true].bad{background:#fff0ea;border-color:#b64c29;color:#983c1e}
+.exercises .item input{scroll-margin-top:100px}
