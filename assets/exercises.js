@@ -58,8 +58,8 @@ const topics = level==='A2'?[
   "Who is doing the favor? With importaría, the pronoun tells you who is being asked."
  ],
  [
-  "Presente y gerundio",
-  "Habits and ongoing actions",
+  "Presente progresivo y habitual",
+  "Present progressive and habits",
   "Estos días puede indicar un cambio temporal aunque ahora hagas otra cosa.",
   "Estos días can signal a temporary change even when you are doing something else right now."
  ],
@@ -148,7 +148,7 @@ const topics = level==='A2'?[
   "For each gap decide whether it describes a scene, a habit or a specific event."
  ],
  [
-  "Gerundio en pasado",
+  "Pasado progresivo",
   "Past progressive",
   "Compara estaba leyendo cuando llegué y estuvo leyendo dos horas en total.",
   "Compare estaba leyendo cuando llegué and estuvo leyendo dos horas en total."
@@ -210,12 +210,101 @@ const topics = level==='A2'?[
 ['Plural y concordancia','Plurals & agreement','Fíjate en el artículo. En plural, la z final cambia a c antes de -es.','Check the article. In the plural a final z changes to c before -es.'],
 ['Corregir información','Correcting information','Habla como Valeria. Después de no, da el dato correcto en primera persona.','Speak as Valeria. After no, give the correct fact in the first person.']
 ]
+// Secondary topics can span several units or apply to only part of a unit.
+const topicIndex=[
+["A personal", "Personal a", "", ["A1.04.3"]],
+["Apócope", "Apocope / shortened adjectives", "apocopation buen mal gran primer", ["A2.30.1", "A2.30.2", "A2.30.3"]],
+["Colocación de pronombres", "Pronoun placement", "posición de pronombres infinitivo gerundio", ["A2.10.4", "A2.21.3", "A2.21.4", "A2.21.5", "A2.28.1", "A2.28.2", "A2.28.3", "A2.28.4"]],
+["Comparativos", "Comparisons", "", ["A2.08.1", "A2.08.2", "A2.08.3", "A2.08.4", "A2.08.5"]],
+["Concordancia de género y número", "Gender and number agreement", "", ["A1.24.2", "A1.24.3"]],
+["Condicional", "Conditional", "", ["A2.09.1", "A2.09.2", "A2.09.4"]],
+["Condicional de cortesía", "Polite conditional", "poder importar", ["A2.09.1", "A2.09.2", "A2.09.4"]],
+["Conectores", "Linking words", "", ["A2.03.1", "A2.03.2", "A2.03.3", "A2.26.1", "A2.26.2", "A2.26.3"]],
+["Consulta médica", "At the doctor's office", "médico doctor salud síntomas health symptoms", ["A2.20.1", "A2.20.2", "A2.20.3", "A2.20.4"]],
+["Contracciones al y del", "Contractions al and del", "", ["A1.04.1", "A1.04.5"]],
+["Cortesía y peticiones", "Polite requests", "", ["A1.14.1", "A1.14.2", "A1.14.3", "A2.09.1", "A2.09.2", "A2.09.4"]],
+["Costar y sentirse", "Costar and sentirse", "", ["A2.02.1", "A2.02.2", "A2.02.3", "A2.02.4"]],
+["Cuantificadores", "Quantifiers", "", ["A1.06.3", "A1.06.4", "A1.16.1", "A1.16.2", "A1.16.3"]],
+["Dar direcciones", "Giving directions", "", ["A1.18.1", "A1.18.2", "A1.18.3", "A1.18.4"]],
+["Demostrativos", "Demonstratives", "", ["A1.08.1", "A1.08.2", "A1.08.3", "A1.08.4"]],
+["Descripción de personas", "Describing people", "", ["A1.10.1", "A1.10.2", "A1.10.3"]],
+["Desde, desde hace, hace...", "Time with desde and hace", "", ["A2.04.1", "A2.04.2", "A2.04.3", "A2.04.4"]],
+["Desde, durante y hasta", "Desde, durante and hasta", "", ["A2.06.1", "A2.06.2", "A2.06.3"]],
+["Doble negación", "Double negation", "", ["A2.29.2", "A2.29.3"]],
+["Doler", "Doler / expressing pain", "", ["A2.20.2"]],
+["El clima", "Weather", "", ["A1.06.1", "A1.06.2", "A1.06.5"]],
+["Empezar a + infinitivo", "Empezar a + infinitive", "", ["A1.22.1", "A1.22.2"]],
+["Es que y excusas", "Excuses with es que", "", ["A2.09.3", "A2.09.4"]],
+["Estilo impersonal", "Impersonal forms", "", ["A1.15.1", "A1.15.2", "A1.15.3", "A1.15.4", "A2.15.1", "A2.15.2", "A2.15.3", "A2.15.4"]],
+["Exclamaciones y reacciones", "Exclamations and reactions", "", ["A2.19.1", "A2.19.2", "A2.19.3", "A2.19.4"]],
+["Expresiones de duración", "Duration", "", ["A2.04.1", "A2.04.2", "A2.04.3", "A2.04.4", "A2.06.1", "A2.06.2", "A2.06.3"]],
+["Expresiones mexicanas", "Mexican expressions", "", ["A2.19.1", "A2.19.2", "A2.19.3", "A2.19.4"]],
+["Formación del plural", "Plural formation", "", ["A1.24.1"]],
+["Futuro perifrástico", "Near future / ir a + infinitive", "ir a + infinitivo futuro próximo futuro inmediato going to", ["A2.11.1", "A2.11.2", "A2.11.3", "A2.11.4"]],
+["Hay que y tener que", "Hay que and tener que", "", ["A2.16.1", "A2.16.2"]],
+["Hay y estar", "Hay and estar", "", ["A1.05.1", "A1.05.3", "A1.05.5", "A1.05.6"]],
+["Imperativo", "Imperative", "", ["A1.18.1", "A1.18.2", "A1.18.3", "A1.18.4", "A2.21.1", "A2.21.2", "A2.21.3", "A2.21.4", "A2.21.5"]],
+["Imperativo afirmativo", "Affirmative commands", "", ["A1.18.1", "A1.18.2", "A1.18.3", "A1.18.4", "A2.21.1", "A2.21.2", "A2.21.3", "A2.21.4", "A2.21.5"]],
+["Imperativo con pronombres", "Commands with pronouns", "", ["A2.21.3", "A2.21.4", "A2.21.5"]],
+["Imperfecto", "Imperfect", "", ["A2.22.1", "A2.22.2", "A2.22.3", "A2.22.4", "A2.22.5", "A2.24.1", "A2.24.2", "A2.24.3", "A2.24.4", "A2.24.5", "A2.24.6"]],
+["Indefinido e imperfecto", "Preterite vs. imperfect", "", ["A2.24.1", "A2.24.2", "A2.24.3", "A2.24.4", "A2.24.5", "A2.24.6"]],
+["Indefinidos", "Indefinite pronouns", "algo nada alguien nadie", ["A2.29.1", "A2.29.2", "A2.29.3", "A2.29.4"]],
+["Interrogativos", "Question words", "", ["A1.01.3", "A1.01.5"]],
+["Ir e irse", "Ir and irse", "", ["A1.23.1"]],
+["Las rutinas", "Routines", "", ["A1.02.1", "A1.02.2", "A1.02.3", "A1.02.4", "A1.13.1", "A1.13.2", "A1.13.3", "A1.13.4", "A1.13.5", "A2.01.1", "A2.01.2", "A2.01.3", "A2.01.4"]],
+["Lo neutro", "Neuter lo", "", ["A2.13.2", "A2.13.3"]],
+["Marcadores temporales", "Time markers", "", ["A2.26.1", "A2.26.2", "A2.26.3"]],
+["Muy y mucho", "Muy and mucho", "", ["A1.06.3", "A1.06.4"]],
+["Negación", "Negation", "", ["A1.25.1", "A2.29.1", "A2.29.2", "A2.29.3", "A2.29.4"]],
+["Objetos", "Object pronouns", "", ["A2.13.1", "A2.13.2", "A2.13.3", "A2.13.4", "A2.14.1", "A2.14.2", "A2.14.3", "A2.14.4", "A2.14.5", "A2.14.6", "A2.14.7", "A2.28.1", "A2.28.2", "A2.28.3", "A2.28.4"]],
+["Obligación y necesidad", "Obligation and necessity", "", ["A1.07.1", "A1.07.2", "A1.07.3", "A2.16.1", "A2.16.2", "A2.16.3"]],
+["Pasado progresivo", "Past progressive", "estar + gerundio en pasado estaba haciendo past continuous imperfect progressive", ["A2.25.1", "A2.25.2", "A2.25.3", "A2.25.4"]],
+["Pasarla bien o mal", "Pasarla bien or mal", "", ["A2.18.2", "A2.18.4"]],
+["Pasiva refleja", "Reflexive passive", "voz pasiva con se passive se", ["A1.15.1", "A1.15.2", "A1.15.3", "A1.15.4", "A2.15.1", "A2.15.2", "A2.15.3", "A2.15.4"]],
+["Pensar + infinitivo", "Pensar + infinitive", "", ["A2.11.2"]],
+["Perfecto e indefinido", "Present perfect vs. preterite", "", ["A2.17.1", "A2.17.2", "A2.17.3", "A2.17.4", "A2.17.5"]],
+["Perífrasis con gerundio", "Gerund constructions", "", ["A2.25.1", "A2.25.2", "A2.25.3", "A2.25.4"]],
+["Perífrasis verbales", "Verbal periphrases", "", ["A1.22.1", "A1.22.2", "A2.10.1", "A2.25.1", "A2.25.2", "A2.25.3", "A2.25.4"]],
+["Porque y para", "Porque and para", "causa y finalidad cause and purpose", ["A2.03.1", "A2.03.2", "A2.03.3"]],
+["Posesivos", "Possessives", "", ["A1.11.1", "A1.11.2", "A1.11.3", "A1.11.4"]],
+["Posición del adjetivo", "Adjective placement", "", ["A2.30.3"]],
+["Preposiciones", "Prepositions", "", ["A1.04.1", "A1.04.3", "A1.04.5"]],
+["Preposiciones de lugar", "Prepositions of place", "ubicación location", ["A1.05.2", "A1.17.1", "A1.17.2", "A1.17.3", "A1.17.4", "A2.07.1", "A2.07.2", "A2.07.3", "A2.07.4"]],
+["Presentaciones", "Introductions", "", ["A1.01.1", "A1.01.2", "A1.01.4"]],
+["Presente habitual", "Habitual present", "", ["A2.10.2", "A2.10.3", "A2.10.5"]],
+["Presente indicativo", "Present indicative", "", ["A1.02.1", "A1.02.2", "A1.02.3", "A1.02.4", "A1.12.1", "A1.12.2", "A1.12.3", "A1.12.4", "A1.12.5", "A1.12.6", "A1.25.1", "A2.01.1", "A2.01.2", "A2.01.3", "A2.01.4", "A2.10.2", "A2.10.3", "A2.10.4", "A2.10.5"]],
+["Presente irregular", "Irregular present", "", ["A1.12.1", "A1.12.2", "A1.12.3", "A1.12.4", "A1.12.5", "A1.12.6"]],
+["Presente progresivo", "Present progressive", "estar + gerundio gerundio en presente present continuous habits and ongoing actions presente y gerundio", ["A2.10.1", "A2.10.2", "A2.10.3", "A2.10.4", "A2.10.5"]],
+["Presente regular", "Regular present", "", ["A1.02.1", "A1.02.2", "A1.02.3", "A1.02.4", "A1.12.6"]],
+["Pretérito", "Preterite", "pretérito indefinido simple past", ["A1.20.5", "A1.21.1", "A1.21.2", "A1.21.3", "A1.21.4", "A2.05.1", "A2.05.2", "A2.05.3", "A2.17.1", "A2.17.2", "A2.17.3", "A2.17.4", "A2.17.5", "A2.23.1", "A2.23.2", "A2.23.3", "A2.23.4", "A2.23.5", "A2.24.1", "A2.24.2", "A2.24.3", "A2.24.4", "A2.24.5", "A2.24.6"]],
+["Pretérito indefinido irregular", "Irregular preterite", "", ["A2.23.1", "A2.23.2", "A2.23.3", "A2.23.4", "A2.23.5"]],
+["Pretérito indefinido regular", "Regular preterite", "", ["A1.21.1", "A1.21.2", "A1.21.3", "A1.21.4"]],
+["Pretérito perfecto", "Present perfect", "pretérito perfecto compuesto", ["A1.20.1", "A1.20.2", "A1.20.3", "A1.20.4", "A1.20.5", "A2.12.1", "A2.12.2", "A2.12.3", "A2.12.4", "A2.17.1", "A2.17.2", "A2.17.3", "A2.17.4", "A2.17.5"]],
+["Pronombres de objeto directo", "Direct object pronouns", "complemento directo OD CD", ["A2.13.1", "A2.13.2", "A2.13.3", "A2.13.4", "A2.14.1", "A2.14.2", "A2.14.3", "A2.14.4", "A2.14.5", "A2.14.6", "A2.14.7", "A2.21.3", "A2.21.4", "A2.21.5"]],
+["Pronombres de objeto indirecto", "Indirect object pronouns", "complemento indirecto OI CI", ["A2.14.1", "A2.14.2", "A2.14.3", "A2.14.4", "A2.14.5", "A2.14.6", "A2.14.7", "A2.21.4"]],
+["Pronombres de sujeto", "Subject pronouns", "", ["A1.01.2"]],
+["Pronombres tónicos tras preposición", "Pronouns after prepositions", "pronombres tónicos después de preposición", ["A2.27.1", "A2.27.2", "A2.27.3"]],
+["Pronominales", "Pronominal verbs", "", ["A1.13.1", "A1.13.2", "A1.13.3", "A1.13.4", "A1.13.5", "A1.23.1", "A2.02.2", "A2.02.3", "A2.02.4"]],
+["Querer + infinitivo", "Querer + infinitive", "", ["A1.03.1", "A1.03.3", "A2.11.2"]],
+["Saber y poder + infinitivo", "Saber and poder + infinitive", "", ["A1.19.1", "A1.19.2", "A1.19.3", "A1.19.4"]],
+["Se impersonal", "Impersonal se", "", ["A1.15.1", "A1.15.2", "A1.15.3", "A1.15.4", "A2.15.1", "A2.15.2", "A2.15.3", "A2.15.4"]],
+["Ser y estar", "Ser and estar", "", ["A1.05.1", "A1.05.4", "A1.05.6"]],
+["Ser y parecer", "Ser and parecer", "", ["A1.10.1", "A1.10.2", "A1.10.3"]],
+["Ser, estar, tener y llamarse", "Ser, estar, tener and llamarse", "", ["A1.01.1", "A1.01.2", "A1.01.4"]],
+["También, tampoco, sí y no", "Agreeing and disagreeing", "", ["A1.09.6"]],
+["Tener que + infinitivo", "Tener que + infinitive", "", ["A1.07.1", "A1.07.2", "A1.07.3"]],
+["Tú y usted", "Tú and usted", "", ["A1.14.1", "A1.14.2", "A1.14.3"]],
+["Valoración de experiencias", "Describing experiences", "", ["A2.18.1", "A2.18.2", "A2.18.3", "A2.18.4"]],
+["Verbos como gustar", "Verbs like gustar", "", ["A1.09.1", "A1.09.2", "A1.09.3", "A1.09.5", "A1.09.6", "A2.02.1", "A2.02.3", "A2.02.4", "A2.18.1", "A2.18.3", "A2.18.4"]],
+["Verbos reflexivos", "Reflexive verbs", "pronombres reflexivos reflexive pronouns", ["A1.13.1", "A1.13.2", "A1.13.3", "A1.13.4", "A1.13.5", "A2.01.1", "A2.01.2", "A2.01.3", "A2.01.4"]],
+["Ya no y todavía", "No longer and still", "", ["A2.22.3", "A2.22.4"]]
+].filter(row=>row[3].some(id=>id.startsWith(level+'.')))
 const main=document.querySelector('#main')
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const norm=s=>s.normalize('NFC').toLowerCase().trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'').trim()
 const bare=s=>norm(s).replace(/[áéíóúü]/g,c=>'aeiouu'['áéíóúü'.indexOf(c)])
 const $=s=>main.querySelector(s)
-let data,store={},topic='',search='',lang=0,last
+let data,store={},topic='',search=query.get('q')||'',lang=0,last
 try{store=JSON.parse(localStorage.getItem(storageKey)||'{}');lang=Number(localStorage.getItem('spc-lang')??store.lang)===1?1:0}catch{}
 const save=()=>{try{localStorage.setItem(storageKey,JSON.stringify(store))}catch{}}
 const tr=(es,en)=>lang?es:en
@@ -225,14 +314,29 @@ const done=e=>store[e.id]?.done
 function header(e){
  return '<div class="bar"><a href="'+(e?catalog:'practice.html#exercises')+'">← '+(e?tr('Todos los ejercicios','All exercises'):'Practice')+'</a><button id="lang" aria-label="'+tr('Switch instructions to English','Cambiar instrucciones a español')+'">'+tr('English','Español')+'</button></div>'
 }
+const searchable=s=>bare(s).replace(/[^a-z0-9ñ]+/g,' ').trim()
+function topicOptions(){
+ const opts=topics.map((t,i)=>'<option value="'+i+'">'+String(i+1).padStart(2,"0")+' · '+esc(t[1-lang])+'</option>').join('')
+ const more=topicIndex.map(([es,en,_,ids],i)=>({name:tr(es,en),i,ids}))
+  .filter(o=>!topics.some((t,i)=>t[1-lang]===o.name&&data.every(e=>(group(e)===i)===o.ids.includes(e.id))))
+  .sort((a,b)=>a.name.localeCompare(b.name,tr('es','en')))
+ if(topic.startsWith('tag')&&!more.some(o=>'tag'+o.i===topic)){
+  const row=topicIndex[Number(topic.slice(3))]
+  more.unshift({i:Number(topic.slice(3)),name:row[1-lang]})
+ }
+ return '<optgroup label="'+tr('Unidades','Units')+'">'+opts+'</optgroup><optgroup label="'+tr('Temas específicos','Specific topics')+'">'+more.map(o=>'<option value="tag'+o.i+'">'+esc(o.name)+'</option>').join('')+'</optgroup>'
+}
 function browse(){
  const n=data.filter(done).length
  const resume=data.find(x=>x.id===store.last&&!done(x))||data.find(x=>!done(x))||data[0]
  const tabs='<div class="levels">'+['A1','A2'].map(l=>'<a class="action '+(level===l?'primary':'')+'" href="?level='+l+'" '+(level===l?'aria-current="page"':'')+'>'+l+' · '+(l==='A1'?tr('Inicial','Beginner'):tr('Básico','Elementary'))+'</a>').join('')+'</div>'
- main.innerHTML=header()+tabs+'<div class="intro"><div class="tag">'+level+' · '+tr('Español de México','Mexican Spanish')+'</div><h1>'+tr('Ejercicios de gramática','Grammar exercises')+'</h1><p>'+tr('Elige un tema para practicar a tu ritmo. Tu avance se guarda en este navegador.','Pick a topic and practice at your own pace. Progress is saved in this browser.')+'</p><div class="bar"><a class="action primary" href="'+link(resume)+'">'+(store.last?tr('Continuar','Continue'):tr('Empezar','Start'))+' · '+esc(resume.title)+' →</a><b>'+n+' / '+data.length+' '+tr('completados','completed')+'</b></div><div class="progress"><div style="width:'+100*n/data.length+'%"></div></div></div><div class="row"><input type="search" class="search" aria-label="'+tr('Buscar','Search')+'" placeholder="'+tr('Buscar por título, tema o código','Search by title, topic or code')+'"><select aria-label="'+tr('Tema','Topic')+'"><option value="">'+tr('Todos los temas','All topics')+'</option>'+topics.map((t,i)=>'<option value="'+i+'">'+t[1-lang]+'</option>').join('')+'</select></div><div class="topics"></div>'
+ main.innerHTML=header()+tabs+'<div class="intro"><div class="tag">'+level+' · '+tr('Español de México','Mexican Spanish')+'</div><h1>'+tr('Ejercicios de gramática','Grammar exercises')+'</h1><p>'+tr('Elige un tema para practicar a tu ritmo. Tu avance se guarda en este navegador.','Pick a topic and practice at your own pace. Progress is saved in this browser.')+'</p><div class="bar"><a class="action primary" href="'+link(resume)+'">'+(store.last?tr('Continuar','Continue'):tr('Empezar','Start'))+' · '+esc(resume.title)+' →</a><b>'+n+' / '+data.length+' '+tr('completados','completed')+'</b></div><div class="progress"><div style="width:'+100*n/data.length+'%"></div></div></div><div class="row"><input type="search" class="search" aria-label="'+tr('Buscar','Search')+'" placeholder="'+tr('Buscar por título, tema o código','Search by title, topic or code')+'"><select aria-label="'+tr('Tema','Topic')+'"><option value="">'+tr('Todos los temas','All topics')+'</option>'+topicOptions()+'</select></div><div class="topics"></div>'
+ const index=new Map(data.map(e=>[e.id,searchable([e.id,e.title,...topics[group(e)].slice(0,2),...topicIndex.filter(r=>r[3].includes(e.id)).flatMap(r=>r.slice(0,3))].join(' '))]))
  function list(){
+ const ids=topic.startsWith('tag')?topicIndex[Number(topic.slice(3))][3]:null
+ const term=searchable(search)
  $('.topics').innerHTML=topics.map((t,i)=>{
- const rows=data.filter(e=>group(e)===i&&(!topic||+topic===i)&&bare([e.id,e.title,t[0],t[1]].join(' ')).includes(bare(search)))
+ const rows=data.filter(e=>group(e)===i&&(ids?ids.includes(e.id):!topic||+topic===i)&&index.get(e.id).includes(term))
  return rows.length?'<section class="topic"><h2>'+t[1-lang]+'</h2>'+rows.map(e=>'<a href="'+link(e)+'"><small>'+e.id.slice(3)+'</small><span lang="es">'+esc(e.title)+'</span><span>'+(done(e)?'✓ '+tr('Listo','Done'):e.items.length+' →')+'</span></a>').join('')+'</section>':''
  }).join('')||tr('No hay coincidencias. Prueba otro tema.','No matches. Try another topic.')
  }
